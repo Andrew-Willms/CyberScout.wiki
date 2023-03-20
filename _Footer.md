@@ -1,1 +1,0 @@
-<img src="https://github.com/Andrew-Willms/CyberCavs-Scouting-System/blob/2023-release/CyberCavsScoutingSystem/ScoutingApp/Resources/AppIcon/appicon.svg" width="48" alt="CyberCavsLogo">
