@@ -1,0 +1,1 @@
+![Test](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/blob/2023-release/CyberCavsScoutingSystem/ScoutingApp/Resources/AppIcon/appicon.svg)
