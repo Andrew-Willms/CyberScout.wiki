@@ -1,9 +1,11 @@
 ### Windows
 For DataIngester v1.0.0-v1.0.2.
 1. Uninstall any older versions of the DataIngester from your device.
-2. Download the file "CCSS.DataViewer-v1.0.X.xlsm" from the appropriate [Github release page](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/releases) (v1.0.2 can be found [here](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/releases/tag/CyberCavs-Scouting-System-v1.0.2)).
-3. Navigate to the downloads folder of your device in a file explorer app. The file explorer app that is installed by default on your device may very depending on the device manufacturer. Common file explorer apps include "Files by Google" and "My Files". In the unlikely even that there is no file explorer app on your device you will have to install one.
-4. In the file explorer app tap the "CCSS.QrCodeScanner-Signed-v1.0.X.apk" file to install the QrCodeScanner or select ...->Install. The process my vary depending on the file explorer app. You may receive a security prompt asking if you are you want to install the application or if you want to trust the developer of the application. If you are willing to install the QrCodeScanner accept the prompt and proceed.
+2. Download the file "CCSS.DataIngester-v1.0.X.zip" from the appropriate [Github release page](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/releases) (v1.0.2 can be found [here](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/releases/tag/CyberCavs-Scouting-System-v1.0.2)).
+3. Move the downloaded file to the directory "C:\Users\[user]\Documents\CCSS".
+4. Extract the contents of the zip achieve and optionally delete the .zip file.
+
+To run the DataIngester navigate to "C:\Users\[user]\Documents\CCSS\DataIngester-v1.0.[X]" and run the shortcut "DataIngester". You may receive several security prompts asking if you are sure you want to run the application. If you are willing to run the DataIngester accept the prompts and proceed.
 
 ***
 
