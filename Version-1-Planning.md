@@ -1,1 +1,6 @@
-Version 1 Planning
+Version 1 of the CCSS is intended to be used to scout the 2023 FRC game Charged Up.
+
+The first version of the CCSS will contain the following components:
+1. A .Net Maui application called the GameMaker that can create Game Specifications that will be used to generate the scouting interface. The GameMaker will be first built for Windows computers but if time allows deployment to other operating system could be enabled.
+2. A .Net Maui application called the ScoutingApp that accepts a Game Specification file and displays an interface with the corresponding counter, textboxes, and dropdowns. If there is not sufficient time to implement ways of importing Game Specification files into the ScoutingApp the Game Specification for the 2023 game will be distributed in the ScoutingApp. The ScoutingApp will be first built for Android devices because Android deployment is very simple but if time allows deployment to other operating systems could be enabled.
+3. A .Net Maui application called the QrCode scanner.
