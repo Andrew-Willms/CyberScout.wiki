@@ -1,4 +1,16 @@
-Version 1 of the CCSS is intended to be used to scout the 2023 FRC game Charged Up.
+_Note: Version 1 of the CCSS is intended to be used to scout the 2023 FRC game Charged Up. We had to make this compromise due to time constraints, but future versions should be compatible with any game. In addition Version 1 of the CCSS is intended for internal use only, but we intend to publish future versions in a more robust manner and with more thorough instructions._
+
+### Previous Years
+During the 2022 season our scouts used a Windows laptops and a WinForms application to scout competitions. This had several drawbacks, namely:
+- It required sourcing numerous Windows laptops since many students did not have access to one.
+- The Windows laptops required frequent charging.
+- Between matches data was transferred via USB stick to a central computer. This took to long and meant we were rushing to transfer files between every match.
+- The application was only designed to work for the 2022 FRC game and making an application for future games would require a complete rewrite.
+
+This year we set out to solve these problems by:
+- Replacing Windows laptops with mobile devices (which students have better access too and require less frequent charging).
+- Transferring data using QR codes.
+- Beginning to build out the infrastructure of our scouting system so that it could collect data on any game.
 
 ### General Structure
 
@@ -13,7 +25,3 @@ The first version of the CCSS will contain the following components:
 - DataIngester: A .Net Maui desktop app that scans for connected devices with the QrCodeScanner and copies the data from the device into a csv file on the computer. The GameMaker will be first built for Windows computers but, if time allows, deployment to other operating system could be enabled.
 
 - DataViewer: An Excel spreadsheet to enable the easy viewing and sorting of the scouted data. The spreadsheet will be linked to the csv file that the DataIngester copies the scouting data to.
-
-### Results of Time Constraints
-
-Due to time constraints the GameMaker was only made for Windows, the ScoutingApp was only made for Android, the ScoutingApp was distributed with the game specification for 2023, the QrCodeScanner was only made for Android, and the DataIngester was only made for windows.
