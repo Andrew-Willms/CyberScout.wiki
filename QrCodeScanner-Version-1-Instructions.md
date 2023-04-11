@@ -8,4 +8,4 @@ For QrCodeScanner v1.0.0-v1.0.2.
 ***
 
 ### iOS
-Due to time constraints, a version of the QrCodeScanner was not in the scope of version 1.
+Due to time constraints, an iOS version of the QrCodeScanner was not in the scope of version 1.
