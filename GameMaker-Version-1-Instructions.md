@@ -1,1 +1,1 @@
-GameMaker Version 1 Instructions
+For the first major version of the CCSS the GameMaker is only a development tool used for creating the Game Specification for the 2023 FRC game Charged Up. In future versions the GameMaker will be an application that can be downloaded and used to create custom Game Specifications.
