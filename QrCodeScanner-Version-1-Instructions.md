@@ -1,0 +1,1 @@
+QrCodeScanner Version 1 Instructions
