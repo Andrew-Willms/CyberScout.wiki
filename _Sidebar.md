@@ -1,5 +1,5 @@
 # My menu
-* [About](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/wiki/Home)
+* [Home](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/wiki/Home)
 * [Planning](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/wiki/Planning)
     * [Version 1](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/wiki/ScoutingApp-Installation-Instructions)
     * [Version 2](https://github.com/Andrew-Willms/CyberCavs-Scouting-System/wiki/ScoutingApp-Installation-Instructions)
