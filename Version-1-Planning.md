@@ -1,6 +1,13 @@
 Version 1 of the CCSS is intended to be used to scout the 2023 FRC game Charged Up.
 
 The first version of the CCSS will contain the following components:
-1. A .Net Maui application called the GameMaker that can create Game Specifications that will be used to generate the scouting interface. The GameMaker will be first built for Windows computers but if time allows deployment to other operating system could be enabled.
-2. A .Net Maui application called the ScoutingApp that accepts a Game Specification file and displays an interface with the corresponding counter, textboxes, and dropdowns. If there is not sufficient time to implement ways of importing Game Specification files into the ScoutingApp the Game Specification for the 2023 game will be distributed in the ScoutingApp. The ScoutingApp will be first built for Android devices because Android deployment is very simple but if time allows deployment to other operating systems could be enabled.
-3. A .Net Maui application called the QrCode scanner.
+
+- GameMaker: A .Net Maui desktop appthat creates Game Specifications that will be used to generate the scouting interface. The GameMaker will be first built for Windows computers but, if time allows, deployment to other operating system could be enabled.
+
+- ScoutingApp: A .Net Maui mobile app that displays the scouting interface based on the game specifications and generates QR codes containing the scouted data. If there is not sufficient time to implement ways of importing Game Specification files into the ScoutingApp the Game Specification for the 2023 game will be distributed in the ScoutingApp. The ScoutingApp will be first built for Android devices but, if time allows, deployment to other operating systems could be enabled.
+
+- QrCodeScanner: A .Net Maui mobile app that scans the QR codes and consolidates the scouting data on a single device. The ScoutingApp will be first built for Android devices but, if time allows, deployment to other operating systems could be enabled.
+
+- DataIngester: A .Net Maui desktop app that scans for connected devices with the QrCodeScanner and copies the data from the device into a csv file on the computer. The GameMaker will be first built for Windows computers but, if time allows, deployment to other operating system could be enabled.
+
+- DataViewer: An Excel spreadsheet linked to the csv file with the scouting data.
