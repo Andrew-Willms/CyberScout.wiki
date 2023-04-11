@@ -10,4 +10,4 @@ The first version of the CCSS will contain the following components:
 
 - DataIngester: A .Net Maui desktop app that scans for connected devices with the QrCodeScanner and copies the data from the device into a csv file on the computer. The GameMaker will be first built for Windows computers but, if time allows, deployment to other operating system could be enabled.
 
-- DataViewer: An Excel spreadsheet linked to the csv file with the scouting data.
+- DataViewer: An Excel spreadsheet to enable the easy viewing and sorting of the scouted data. The spreadsheet will be linked to the csv file that the DataIngester copies the scouting data to.
